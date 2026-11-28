@@ -13,7 +13,10 @@ base {
 repositories {
     mavenCentral()
 }
-
+minecraft    
+{  modLoader "fabric" }
+ { version "1.21.1" }
+   mappings "net.fabricmc:yarn:1.21.1+build.1:v2" } 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
 
